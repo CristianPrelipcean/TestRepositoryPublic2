@@ -1,0 +1,1352 @@
+{
+  "tableName": "tab_ErrorList",
+  "description": "List of error codes and where it is coming from",
+  "restrictionTypeId": "Internal",
+  "isInputUnique": true,
+  "groupName": "Errors",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_ErrorId",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "Message",
+      "type": "Text",
+      "allowNull": true,
+      "functionDefinition": "(Text:string):string"
+    },
+    {
+      "name": "ScriptSource",
+      "type": "Text",
+      "allowNull": true
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "946"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 12001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 12001: Could not find entry in tab_BoardLibrary for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_BoardLibrary"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "947"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 12002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 12002: Could not find entry in tab_EdgeLibrary for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_EdgeLibrary"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "948"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 12003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 12003: Could not find entry in tab_HardwareDrillVertLibrary for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_HardwareDrillVertLibrary"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "949"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13001: Could not find entry in tab_BoardMapping for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_BoardMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "950"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13002: Could not find entry in tab_EdgeMapping for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_EdgeMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "951"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13003: Could not find entry in tab_HingeMapping for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_HingeMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "952"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 11001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 11001: Could not find entry in tab_EdgeJointTypeConstruction for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_EdgeJointTypeConstruction"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "953"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13005"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13005: Could not find entry in tab_ObjectMapping for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_ObjectMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "954"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13006"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13006: Could not find entry in tab_ProcessingMapping for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_ProcessingMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "955"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 14001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 14001: Could not find entry in tab_EdgeNumberSettings for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_EdgeNumberSettings"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "956"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 14002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 14002: Could not find entry in tab_EdgeSettings for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_EdgeSettings"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "957"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 14003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 14003: Could not find entry in tab_PartSettings for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_PartSettings"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "958"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15001: Could not find entry in tab_ErrorList for ErrorId 15001'"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_ErrorList"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "959"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15002: Could not find entry in tab_GrainDirection for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_GrainDirection"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "960"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15003: Could not find entry in tab_HingePosition for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_HingePosition"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "961"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15004"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15004: Could not find entry in tab_PartOverdimension for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_PartOverdimension"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "962"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 30001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 30001: The ColorTop and ColorBottom are not the same. Please check function ue_bomout_Board for input value:' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "ue_BoardInfo"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "963"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13004"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13004: Could not find entry in tab_EdgeJointTypeMapping for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_EdgeJointTypeMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "964"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 11002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 11002: Could not find entry in tab_HandlePosConstruction for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_HandlePosConstruction"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "965"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21004"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21004: Drills for handle are blocked, minimum one drill is outside of the board!:' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_Handle [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "966"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13007"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13007: Could not find entry in tab_MaterialMapping for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_MaterialMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "967"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40001: The provided descriptor does not match the dimension. '  + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_Descriptor"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "968"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40002: The required front data could not be calculated. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontpanelWeightCalculations"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "969"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40003: Could not insert the data for the board: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_BoardBom"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "970"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 14004"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 14004: Could not find entry in tab_EdgeProcessingSettings for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_EdgeProcessingSettings"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "971"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21001: Front panel can not be inserted. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_FrontPanel01 [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "972"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21002: Shelf panel can not be inserted. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_ShelfPanel01 [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "973"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21003: Side panel can not be inserted. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_SidePanel01 [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "974"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 22001"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 22001: Part can not be inserted.' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mr_Part [Module data script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "975"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40004"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40004: BOM could not be created. No plan to build the plate found'"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_BoardBom"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "976"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40005"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40005: Bonding failed: master thickness >= target.'"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_BondingBoards"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "977"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40006"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40006: Bonding algorithm failed. No valid layer combination found.'"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_BondingBoards"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "978"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40007"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40007: No range match found although bonding=false. Target thickness: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_BondingBoards"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "979"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13008"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13008: Could not find entry in tab_Boardmapping for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_BoardMapping"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "980"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13009"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13009: Could not find entry in tab_Boardlibrary for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_Boards"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "981"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13010"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13010: Could not find entry in tab_Boardlibrary for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_Boards"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "982"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 13011"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 13011: Could not find entry in tab_ProcessingDrillVertCalculation for input value: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_ProcessingDrillVertCalculation"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "983"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21007"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21007: Module \"DrillVert\" cannot be inserted.' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_DrillVert"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "984"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21005"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21005: Hinge mapping not found for supplier | program | mounting type'"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_Hinge"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "985"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21006"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21006: Front thickness is out of range for this hinge!' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_Hinge"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "986"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21008"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21008: Please check the drilling positions. One or more drilling positions are invalid at the moment.' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_DrillVert && mc_DrillHor"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "987"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21009"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21009: Module \"DrillHor\" cannot be inserted.' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_DrillHor"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "988"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21010"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21010: Module \"Hinge\" cannot be inserted.' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_Hinge"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "989"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21011"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21010: Module \"Handle\" cannot be inserted.' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_Handle"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "990"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15006"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15006: Could not find entry in tab_PanelWoodFrameConstruction for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_PanelWoodFrameConstruction"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "991"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15005"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15005: Could not find entry in tab_FrontBufferPosition for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_FrontBufferPosition"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "992"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21012"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21012: Front buffer result in mod_Information[0] is invalid. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_FrontBuffer [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "993"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21013"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21013: Module \"FrontBuffer\" cannot be inserted. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_FrontBuffer [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "994"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 22002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 22002: Front buffers are only possible on parts with the part view FrontView. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "me_FrontBuffer [After data completion script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "995"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 22003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 22003: Front buffer module cannot be inserted. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "me_FrontBuffer [After data completion script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "996"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40008"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40008: Front buffers require the opening direction Left, Right or Front. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "997"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40009"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40009: Front buffers require a length, width and thickness greater than 0. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "998"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40010"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40010: No front buffer type is selected. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "999"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40011"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40011: The edge distance offset of a side with front buffers is missing or invalid. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1000"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Warning 40012"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Warning 40012: The edge distance offset of a side without front buffers is ignored. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1001"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40013"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40013: Front buffer drill data not found or not unique. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1002"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40014"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40014: Front buffer drill data are invalid. Expected DrillVertical, XA = 0, YA = 0, DU and TI greater than 0. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1003"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40015"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40015: No front buffer position found in tab_FrontBufferPosition. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1004"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40016"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40016: Several equally specific rows found in tab_FrontBufferPosition. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1005"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40017"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40017: The edge distance in tab_FrontBufferPosition is missing or invalid. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1006"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40018"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40018: The front buffer descriptor is empty. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1007"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40019"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40019: The front buffer descriptor returns no valid position. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1008"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40020"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40020: A front buffer drill does not lie completely on the front. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1009"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40021"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40021: The front buffer drill depth must be smaller than the part thickness. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1010"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40022"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40022: Front buffer drills overlap. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1011"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40023"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40023: Front buffer calculation failed. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    }
+  ]
+}

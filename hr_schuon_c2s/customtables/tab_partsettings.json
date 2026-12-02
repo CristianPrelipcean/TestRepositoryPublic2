@@ -1,0 +1,299 @@
+{
+  "tableName": "tab_PartSettings",
+  "description": "Settings for parts",
+  "restrictionTypeId": "Public",
+  "groupName": "Bom",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_Part",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_TypeElement",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "BomPartDescription",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "PartGroup",
+      "type": "Text",
+      "allowNull": true
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "47"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "part_Side"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "Sides"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "Side"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "Sides"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "48"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "part_Shelf"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "Shelves"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "Shelf"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "Shelves"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "49"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "part_Front"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "Backwalls"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "Backwall"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "Fronts"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "50"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "part_Front"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "Fronts"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "Front"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "Fronts"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "51"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "cpart_EndPanelPartLeft"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "CornerFillers"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "End panel left"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "End panel"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "52"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "cpart_EndPanelPartRight"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "CornerFillers"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "End panel right"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "End panel"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "53"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "cpart_EndPanelPartFront"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "CornerFillers"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "End panel front"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "End panel"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "54"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "cpart_EndPanelPartRight"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "EndPanel"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "End panel right"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "End panel"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "55"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "cpart_EndPanelPartFront"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "EndPanel"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "End panel front"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "End panel"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "56"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "cpart_FillerLeft"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "FillerPanel"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "Filler left"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "Filler"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "57"
+        },
+        {
+          "columnName": "in_Part",
+          "value": "cpart_FillerRight"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "FillerPanel"
+        },
+        {
+          "columnName": "BomPartDescription",
+          "value": "Filler right"
+        },
+        {
+          "columnName": "PartGroup",
+          "value": "Filler"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "functionId": "cprocess_GlassCeramicDrillPlan",
+  "description": "Direct geometry plan for two-face glass/ceramic drilling",
+  "funcType": "Function",
+  "restrictionTypeId": "Custom",
+  "funcDef": "cprocess_GlassCeramicDrillPlan(length: number, width: number, thickness: number, partView: string, backDiameter: number, backDepth: number, frontDiameter: number, frontDepth: number, positions: { u: number; v: number }[]): { x: number; y: number; z: number; dimX: number; dimY: number; dimZ: number; graphicX: number; graphicY: number; graphicZ: number; graphicDimX: number; graphicDimY: number; graphicDimZ: number; extrusion: \"x\" | \"y\" | \"z\"; diameter: number; depth: number; quantity: number }"
+}

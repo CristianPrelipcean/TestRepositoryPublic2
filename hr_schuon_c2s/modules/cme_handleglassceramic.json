@@ -1,0 +1,156 @@
+{
+  "moduleId": "cme_HandleGlassCeramic",
+  "shortName": "Handle Glass&Ceramic",
+  "configurable": true,
+  "isRoot": false,
+  "isConfigDummy": false,
+  "isGroupOrchestrator": false,
+  "isDropContainer": false,
+  "description": "Equipment module for handles",
+  "groupName": "Processing",
+  "imageId": "f4d9fd92-9f46-466d-b4fd-050592e4c821:mc_Handle.jpg",
+  "restrictionTypeId": "Custom",
+  "childModules": [
+    {
+      "moduleId": "cmc_HandleGlassCeramic"
+    }
+  ],
+  "assignedVariants": [
+    {
+      "variantId": "cmod_DiameterGlassCeramic",
+      "default": "8",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "cmod_DiameterWood",
+      "default": "6.3",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Color",
+      "previewValue": "Dekton_Laurent",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_DrillEntireThk",
+      "default": "true",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_DrillQty",
+      "default": "2",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_DrillSide",
+      "default": "Back",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_DrillingDistance",
+      "previewValue": "128",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_DrillinglineLogic",
+      "default": "DrillQty",
+      "required": false,
+      "derive": false,
+      "fixed": true
+    },
+    {
+      "variantId": "mod_HandleOrientation",
+      "default": "Hor",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_HandlePosHor",
+      "default": "Outside",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_HandlePosVert",
+      "default": "Top",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Length",
+      "previewValue": "1000",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_OpeningDirection",
+      "previewValue": "Left",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_PositionX",
+      "previewValue": "20",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_PositionY",
+      "previewValue": "20",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Program",
+      "previewValue": "Verbundkeramik",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Thickness",
+      "previewValue": "19",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_TypeElement",
+      "previewValue": "Fronts",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Width",
+      "previewValue": "500",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    }
+  ],
+  "assignedParts": [],
+  "assignedCustomTables": [],
+  "assignedFunctions": []
+}

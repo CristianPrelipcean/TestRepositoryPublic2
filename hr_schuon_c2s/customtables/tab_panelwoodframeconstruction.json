@@ -1,0 +1,1438 @@
+{
+  "tableName": "tab_PanelWoodFrameConstruction",
+  "description": "Panel wood frame construction",
+  "restrictionTypeId": "Public",
+  "isInputUnique": true,
+  "groupName": "FrontConstruction",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_TypeElement",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_Program",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_PartDesign",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ColorGrainGroupId",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_FillingColorGrainGroupId",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_FrameFillingType",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "InHouseProduction",
+      "type": "Bool",
+      "allowNull": true
+    },
+    {
+      "name": "ConstructionType",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "FrameType",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "FramePartsWidthHor",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "FramePartsWidthVert",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "FrameFillingThk",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "FrameHorGrainDirection",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "FrameVertGrainDirection",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "FillingGrainDirection",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "GrooveDepth",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "GrooveZ",
+      "type": "Text",
+      "allowNull": true,
+      "functionDefinition": "(m:any, grooveWidth:number):number"
+    },
+    {
+      "name": "GrooveWidth",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "RebateWidth",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "RebateDepth",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "BeadWidth",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "BeadThickness",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "FillingClearance",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "GraphicFileId",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "ProcessingItem",
+      "type": "Text",
+      "allowNull": true
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "17"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Wood"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "8"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "18"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Glass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "19"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Wood"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "8"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "20"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Glass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "21"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Wood"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "8"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "22"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Glass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "23"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Wood"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "8"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "24"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Glass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "25"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "SatinGlass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "26"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "SatinGlass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "27"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "SatinGlass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "28"
+        },
+        {
+          "columnName": "in_TypeElement",
+          "value": "All"
+        },
+        {
+          "columnName": "in_Program",
+          "value": "All"
+        },
+        {
+          "columnName": "in_PartDesign",
+          "value": "All"
+        },
+        {
+          "columnName": "in_ColorGrainGroupId",
+          "value": "NoGrain"
+        },
+        {
+          "columnName": "in_FillingColorGrainGroupId",
+          "value": "Grain"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "SatinGlass"
+        },
+        {
+          "columnName": "InHouseProduction",
+          "value": "true"
+        },
+        {
+          "columnName": "ConstructionType",
+          "value": "Groove"
+        },
+        {
+          "columnName": "FrameType",
+          "value": "HeightCoveredWidth"
+        },
+        {
+          "columnName": "FramePartsWidthHor",
+          "value": "75"
+        },
+        {
+          "columnName": "FramePartsWidthVert",
+          "value": "75"
+        },
+        {
+          "columnName": "FrameFillingThk",
+          "value": "5"
+        },
+        {
+          "columnName": "FrameHorGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FrameVertGrainDirection",
+          "value": "None"
+        },
+        {
+          "columnName": "FillingGrainDirection",
+          "value": "Lengthwise"
+        },
+        {
+          "columnName": "GrooveDepth",
+          "value": "10"
+        },
+        {
+          "columnName": "GrooveZ",
+          "value": "5"
+        },
+        {
+          "columnName": "GrooveWidth",
+          "value": "9"
+        },
+        {
+          "columnName": "RebateWidth",
+          "value": "10"
+        },
+        {
+          "columnName": "RebateDepth",
+          "value": "13"
+        },
+        {
+          "columnName": "BeadWidth",
+          "value": "12"
+        },
+        {
+          "columnName": "BeadThickness",
+          "value": "4"
+        },
+        {
+          "columnName": "FillingClearance",
+          "value": "2"
+        },
+        {
+          "columnName": "GraphicFileId",
+          "value": ""
+        },
+        {
+          "columnName": "ProcessingItem",
+          "value": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "moduleId": "me_FrontBuffer",
+  "shortName": "Front buffer",
+  "configurable": true,
+  "isRoot": false,
+  "isConfigDummy": false,
+  "isGroupOrchestrator": false,
+  "isDropContainer": false,
+  "description": "Equipment module for front buffers",
+  "groupName": "Processing",
+  "imageId": "7bcebac1-c100-4c29-84dd-7589845d77fd:Buffer.jpg",
+  "restrictionTypeId": "Public",
+  "childModules": [
+    {
+      "moduleId": "mc_FrontBuffer"
+    }
+  ],
+  "assignedVariants": [
+    {
+      "variantId": "mod_DrillSide",
+      "default": "Back",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrontBufferDescriptor",
+      "default": "Automatic",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrontBufferLeftOffsetX",
+      "default": "0",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrontBufferRightOffsetX",
+      "default": "0",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrontBufferType",
+      "default": "Ø5↓5.5",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Length",
+      "previewValue": "1000",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_OpeningDirection",
+      "previewValue": "Left",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Program",
+      "previewValue": "Melamin_Woodline",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Thickness",
+      "previewValue": "19",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_TypeElement",
+      "previewValue": "Fronts",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Width",
+      "previewValue": "500",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    }
+  ],
+  "assignedParts": [],
+  "assignedCustomTables": [
+    {
+      "customTableId": "tab_ErrorList"
+    },
+    {
+      "customTableId": "tab_FrontBufferPosition"
+    },
+    {
+      "customTableId": "tab_HardwareDrillVertLibrary"
+    },
+    {
+      "customTableId": "tab_ObjectMapping"
+    },
+    {
+      "customTableId": "tab_ProcessingMapping"
+    }
+  ],
+  "assignedFunctions": [
+    {
+      "functionId": "find_ErrorList"
+    },
+    {
+      "functionId": "find_FrontBufferPosition"
+    },
+    {
+      "functionId": "find_HardwareDrillVertLibrary"
+    },
+    {
+      "functionId": "find_ObjectMapping"
+    },
+    {
+      "functionId": "find_ProcessingMapping"
+    },
+    {
+      "functionId": "process_BasicTableQuery"
+    },
+    {
+      "functionId": "process_Descriptor"
+    },
+    {
+      "functionId": "process_FrontBuffer"
+    }
+  ]
+}

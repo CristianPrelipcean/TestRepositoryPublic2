@@ -1,0 +1,120 @@
+{
+  "variantId": "mod_TypeElement",
+  "shortName": "Type element",
+  "variantTypeId": "Text",
+  "description": "Defines the element type of the part",
+  "restrictionTypeId": "Public",
+  "groupName": "Global",
+  "imageId": "adf34c0c-1ee6-402c-9cb4-e1f97337bb26:TypeElement.jpg",
+  "isArray": false,
+  "isPosRelevant": true,
+  "mainAttr": false,
+  "userRight": "Master",
+  "implicitRelevant": false,
+  "matrix": [
+    {
+      "id": "PartView",
+      "type": "Text",
+      "shortName": "View of the part",
+      "default": "FrontView"
+    }
+  ],
+  "selections": [
+    {
+      "value": "Backwalls",
+      "description": "Backwalls",
+      "shortName": "Backwalls",
+      "imageId": "5f7f0266-9582-4486-b195-2ec0977ba01a:Backwalls.jpg",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "FrontView"
+        }
+      ]
+    },
+    {
+      "value": "Fronts",
+      "description": "Fronts",
+      "shortName": "Fronts",
+      "imageId": "a5951fbf-f36c-4a1b-b4d1-80b5adb62d64:Fronts.jpg",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "FrontView"
+        }
+      ]
+    },
+    {
+      "value": "Shelves",
+      "description": "Shelves",
+      "shortName": "Shelves",
+      "imageId": "7523f408-6345-41d6-b0f2-4d5e55e95db3:Shelves.jpg",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "ShelfView"
+        }
+      ]
+    },
+    {
+      "value": "Sides",
+      "description": "Sides",
+      "shortName": "Sides",
+      "imageId": "29c701f4-e7b5-4ecf-8f23-c01d095c0285:Sides.jpg",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "SideView"
+        }
+      ]
+    },
+    {
+      "value": "EndPanel",
+      "description": "Part front of the end panel",
+      "shortName": "End panel",
+      "imageId": "f6dd63a2-fb3a-40a0-9023-aa4c8a09a716:EndPanel_1.jpg",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "FrontView"
+        }
+      ]
+    },
+    {
+      "value": "CornerFillers",
+      "description": "Corner fillers",
+      "shortName": "Corner fillers",
+      "imageId": "70f90d44-3e8d-4f80-a229-b1f45a79ee4c:CornerFillers.jpg",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "FrontView"
+        }
+      ]
+    },
+    {
+      "value": "FillerPanel",
+      "description": "Filler panel",
+      "shortName": "Filler panel",
+      "imageId": "7e336a26-89eb-48c2-9580-c2a4595afe0e:FillerPanel.jpg",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "FrontView"
+        }
+      ]
+    },
+    {
+      "value": "Woodframe",
+      "description": "Woodframe",
+      "shortName": "Woodframe",
+      "imageId": "259f2fed-dd86-4fed-9658-0376b0c2d153:Holzrahmen.png",
+      "matrix": [
+        {
+          "id": "PartView",
+          "value": "FrontView"
+        }
+      ]
+    }
+  ]
+}

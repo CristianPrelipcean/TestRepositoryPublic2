@@ -1,0 +1,282 @@
+{
+  "moduleId": "md_PanelWoodFrame",
+  "shortName": "Panel wood frame front",
+  "configurable": true,
+  "isRoot": true,
+  "isConfigDummy": true,
+  "isGroupOrchestrator": false,
+  "isDropContainer": false,
+  "description": "Panel wood frame front",
+  "groupName": "Library",
+  "imageId": "ebb2a830-960b-4ccc-a46c-1a30d452e48f:29372188-8082-479b-9986-2a6ca72de967_modulesubarticle.png",
+  "restrictionTypeId": "Public",
+  "childModules": [
+    {
+      "moduleId": "mc_PanelWoodFrame01"
+    },
+    {
+      "moduleId": "me_DrillHor"
+    },
+    {
+      "moduleId": "me_DrillVert"
+    },
+    {
+      "moduleId": "me_FrontBuffer"
+    },
+    {
+      "moduleId": "me_Handle"
+    },
+    {
+      "moduleId": "me_Hinge"
+    }
+  ],
+  "assignedVariants": [
+    {
+      "variantId": "cmod_EdgeColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_BtmColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Color",
+      "default": "34139_Wildeiche",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeBackClass",
+      "default": "Thick",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeBackColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeFrontClass",
+      "default": "Thick",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeFrontColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeJointType",
+      "default": "LSLS",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeLeftClass",
+      "default": "Thick",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeLeftColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeRightClass",
+      "default": "Thick",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_EdgeRightColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FillingGrainDirection",
+      "default": "Automatic",
+      "previewValue": "Automatic",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrameFillingColor",
+      "default": "SatinGlass",
+      "previewValue": "SatinGlass",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrameFillingThk",
+      "default": "0",
+      "previewValue": "0",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrameFillingType",
+      "default": "Glass",
+      "previewValue": "Glass",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrameHorGrainDirection",
+      "default": "Automatic",
+      "previewValue": "Automatic",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FramePartsWidthHor",
+      "default": "0",
+      "previewValue": "0",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FramePartsWidthVert",
+      "default": "0",
+      "previewValue": "0",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrameType",
+      "default": "Automatic",
+      "previewValue": "Automatic",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_FrameVertGrainDirection",
+      "default": "Automatic",
+      "previewValue": "Automatic",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Information",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Length",
+      "default": "600",
+      "previewValue": "600",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_OpeningDirection",
+      "default": "Left",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_PartDesign",
+      "default": "Demo_Stiles",
+      "previewValue": "Demo_Stiles",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_PartGrain",
+      "default": "Lengthwise",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Program",
+      "default": "Melamin_Woodline",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Thickness",
+      "default": "19",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_TypeElement",
+      "default": "Fronts",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Width",
+      "default": "800",
+      "previewValue": "800",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    }
+  ],
+  "assignedParts": [],
+  "assignedCustomTables": [
+    {
+      "customTableId": "tab_EdgeJointTypeConstruction"
+    },
+    {
+      "customTableId": "tab_MaterialMapping"
+    },
+    {
+      "customTableId": "tab_PanelWoodFrameConstruction"
+    }
+  ],
+  "assignedFunctions": [
+    {
+      "functionId": "find_ErrorList"
+    },
+    {
+      "functionId": "find_PanelWoodFrameConstruction"
+    },
+    {
+      "functionId": "process_BasicTableQuery"
+    },
+    {
+      "functionId": "process_PanelWoodFrameConstruction"
+    }
+  ]
+}
