@@ -1,0 +1,211 @@
+{
+  "tableName": "tab_ShippingCosts",
+  "description": "Shipping costs are calculated based on the cost of the order",
+  "restrictionTypeId": "Public",
+  "isInputUnique": true,
+  "groupName": "ShippingCosts",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_TotalPriceMin",
+      "type": "Real",
+      "allowNull": false
+    },
+    {
+      "name": "in_TotalPriceMax",
+      "type": "Real",
+      "allowNull": false
+    },
+    {
+      "name": "in_ValidFrom",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ValidUntil",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "ShippingCosts",
+      "type": "Real",
+      "allowNull": false
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1"
+        },
+        {
+          "columnName": "in_TotalPriceMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_TotalPriceMax",
+          "value": "99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "23"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "2"
+        },
+        {
+          "columnName": "in_TotalPriceMin",
+          "value": "100"
+        },
+        {
+          "columnName": "in_TotalPriceMax",
+          "value": "199"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "50"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "3"
+        },
+        {
+          "columnName": "in_TotalPriceMin",
+          "value": "200"
+        },
+        {
+          "columnName": "in_TotalPriceMax",
+          "value": "299"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "4"
+        },
+        {
+          "columnName": "in_TotalPriceMin",
+          "value": "300"
+        },
+        {
+          "columnName": "in_TotalPriceMax",
+          "value": "499"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "85"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "5"
+        },
+        {
+          "columnName": "in_TotalPriceMin",
+          "value": "500"
+        },
+        {
+          "columnName": "in_TotalPriceMax",
+          "value": "799"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "6"
+        },
+        {
+          "columnName": "in_TotalPriceMin",
+          "value": "800"
+        },
+        {
+          "columnName": "in_TotalPriceMax",
+          "value": "99999999"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "0"
+        }
+      ]
+    }
+  ],
+  "dataSource": "Default",
+  "changedAt": "2026-08-31T06:12:30.5224672+00:00"
+}

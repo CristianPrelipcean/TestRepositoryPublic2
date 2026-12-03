@@ -1,0 +1,110 @@
+{
+  "tableName": "tab_PanelWoodFramePrice",
+  "description": "Material prices for panel wood frame",
+  "restrictionTypeId": "Public",
+  "isInputUnique": true,
+  "groupName": "Material",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_FrameFillingType",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ValidFrom",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ValidUntil",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "PricePerSquareMeter",
+      "type": "Real",
+      "allowNull": false
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Wood"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "PricePerSquareMeter",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "2"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "Glass"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "PricePerSquareMeter",
+          "value": "126"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "3"
+        },
+        {
+          "columnName": "in_FrameFillingType",
+          "value": "SatinGlass"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "PricePerSquareMeter",
+          "value": "159"
+        }
+      ]
+    }
+  ],
+  "dataSource": "Default",
+  "changedAt": "2026-12-02T06:42:29.1639798+00:00"
+}

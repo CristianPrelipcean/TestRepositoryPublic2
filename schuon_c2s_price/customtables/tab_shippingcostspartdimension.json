@@ -1,0 +1,155 @@
+{
+  "tableName": "tab_ShippingCostsPartDimension",
+  "description": "Shipping costs are calculated based on the largest part dimension",
+  "restrictionTypeId": "Public",
+  "isInputUnique": true,
+  "groupName": "ShippingCosts",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_LargestPartDimensionMin",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "in_LargestPartDimensionMax",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "in_ValidFrom",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ValidUntil",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "ShippingCosts",
+      "type": "Real",
+      "allowNull": false
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "5"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMin",
+          "value": "1"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMax",
+          "value": "1199.99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "6"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMin",
+          "value": "1200"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMax",
+          "value": "1599.99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "95"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "7"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMin",
+          "value": "1600"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMax",
+          "value": "2399.99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "150"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "8"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMin",
+          "value": "2400"
+        },
+        {
+          "columnName": "in_LargestPartDimensionMax",
+          "value": "9999.99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "ShippingCosts",
+          "value": "230"
+        }
+      ]
+    }
+  ],
+  "dataSource": "Default",
+  "changedAt": "2026-12-01T06:34:40.1998659+00:00"
+}

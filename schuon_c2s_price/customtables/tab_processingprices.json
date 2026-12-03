@@ -1,0 +1,336 @@
+{
+  "tableName": "tab_ProcessingPrices",
+  "description": "Processing prices",
+  "restrictionTypeId": "Public",
+  "isInputUnique": true,
+  "groupName": "Processing",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_Name",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_DiameterMin",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "in_DiameterMax",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "in_ValidFrom",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ValidUntil",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "Price",
+      "type": "Real",
+      "allowNull": false
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "30"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "me_DrillVert"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "1"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "10"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "6.9"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "31"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "me_DrillVert"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "10"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "999"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "32"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "me_Handle"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "33"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "me_Hinge"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "6.9"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "34"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "me_DrillHor"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "35"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "cme_Drawer"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "36"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "cme_HandleGlassCeramic"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "10"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "37"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "cme_DrillVertGlassCeramic"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "9"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "38"
+        },
+        {
+          "columnName": "in_Name",
+          "value": "cme_DrillVertGlassCeramic"
+        },
+        {
+          "columnName": "in_DiameterMin",
+          "value": "10"
+        },
+        {
+          "columnName": "in_DiameterMax",
+          "value": "99"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "Price",
+          "value": "30"
+        }
+      ]
+    }
+  ],
+  "dataSource": "Default",
+  "changedAt": "2026-09-01T06:23:57.6065557+00:00"
+}

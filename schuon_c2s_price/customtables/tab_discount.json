@@ -1,0 +1,182 @@
+{
+  "tableName": "tab_Discount",
+  "description": "Discount based on discount group",
+  "restrictionTypeId": "Public",
+  "isInputUnique": true,
+  "groupName": "Customer",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_DiscountGroup",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ValidFrom",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_ValidUntil",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "DiscountFactor",
+      "type": "Real",
+      "allowNull": false
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "7"
+        },
+        {
+          "columnName": "in_DiscountGroup",
+          "value": "DiscountGroup1"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "DiscountFactor",
+          "value": "1.1"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "8"
+        },
+        {
+          "columnName": "in_DiscountGroup",
+          "value": "DiscountGroup2"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "DiscountFactor",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "9"
+        },
+        {
+          "columnName": "in_DiscountGroup",
+          "value": "DiscountGroup3"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "DiscountFactor",
+          "value": "0.95"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "10"
+        },
+        {
+          "columnName": "in_DiscountGroup",
+          "value": "DiscountGroup4"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "DiscountFactor",
+          "value": "0.9"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "11"
+        },
+        {
+          "columnName": "in_DiscountGroup",
+          "value": "DiscountGroup5"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "DiscountFactor",
+          "value": "0.85"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "12"
+        },
+        {
+          "columnName": "in_DiscountGroup",
+          "value": "DiscountGroup6"
+        },
+        {
+          "columnName": "in_ValidFrom",
+          "value": "2026-09-01"
+        },
+        {
+          "columnName": "in_ValidUntil",
+          "value": "2099-12-31"
+        },
+        {
+          "columnName": "DiscountFactor",
+          "value": "0.8"
+        }
+      ]
+    }
+  ],
+  "dataSource": "Default",
+  "changedAt": "2026-08-31T06:56:47.9464517+00:00"
+}
