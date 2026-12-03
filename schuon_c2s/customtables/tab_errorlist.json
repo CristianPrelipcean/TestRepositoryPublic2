@@ -907,6 +907,446 @@
           "value": "mc_Handle"
         }
       ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "990"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15006"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15006: Could not find entry in tab_PanelWoodFrameConstruction for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_PanelWoodFrameConstruction"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "991"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 15005"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 15005: Could not find entry in tab_FrontBufferPosition for input values: ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "find_FrontBufferPosition"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "992"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21012"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21012: Front buffer result in mod_Information[0] is invalid. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_FrontBuffer [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "993"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 21013"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 21013: Module \"FrontBuffer\" cannot be inserted. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "mc_FrontBuffer [Construction plan script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "994"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 22002"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 22002: Front buffers are only possible on parts with the part view FrontView. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "me_FrontBuffer [After data completion script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "995"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 22003"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 22003: Front buffer module cannot be inserted. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "me_FrontBuffer [After data completion script]"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "996"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40008"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40008: Front buffers require the opening direction Left, Right or Front. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "997"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40009"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40009: Front buffers require a length, width and thickness greater than 0. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "998"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40010"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40010: No front buffer type is selected. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "999"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40011"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40011: The edge distance offset of a side with front buffers is missing or invalid. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1000"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Warning 40012"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Warning 40012: The edge distance offset of a side without front buffers is ignored. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1001"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40013"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40013: Front buffer drill data not found or not unique. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1002"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40014"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40014: Front buffer drill data are invalid. Expected DrillVertical, XA = 0, YA = 0, DU and TI greater than 0. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1003"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40015"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40015: No front buffer position found in tab_FrontBufferPosition. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1004"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40016"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40016: Several equally specific rows found in tab_FrontBufferPosition. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1005"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40017"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40017: The edge distance in tab_FrontBufferPosition is missing or invalid. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1006"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40018"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40018: The front buffer descriptor is empty. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1007"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40019"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40019: The front buffer descriptor returns no valid position. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1008"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40020"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40020: A front buffer drill does not lie completely on the front. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1009"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40021"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40021: The front buffer drill depth must be smaller than the part thickness. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1010"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40022"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40022: Front buffer drills overlap. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1011"
+        },
+        {
+          "columnName": "in_ErrorId",
+          "value": "Error 40023"
+        },
+        {
+          "columnName": "Message",
+          "value": "'Error 40023: Front buffer calculation failed. ' + Text"
+        },
+        {
+          "columnName": "ScriptSource",
+          "value": "process_FrontBuffer"
+        }
+      ]
     }
   ]
 }

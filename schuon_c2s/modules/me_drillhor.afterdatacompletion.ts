@@ -8,8 +8,10 @@
 // Add construction module
 //
 // Revisions:
+// 2026-11-26 | Ludwig Weber | Remove obsolete preview status propagation and guards.
 // 
 //===================================================
 
 let DrillHor = this.addOD_M_mc_DrillHor();
   DrillHor.setOrigin(0,0,0)
+

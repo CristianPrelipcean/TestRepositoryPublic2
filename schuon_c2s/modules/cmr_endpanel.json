@@ -8,11 +8,14 @@
   "isDropContainer": false,
   "description": "End panel",
   "groupName": "Root",
-  "imageId": "21919ca0-61f9-489f-905a-cdfaea8afffe:EndPanel.jpg",
+  "imageId": "f4e98f70-f32c-4ce7-8038-89fd8e381c9b:EndPanel.jpg",
   "restrictionTypeId": "Custom",
   "childModules": [
     {
       "moduleId": "cmc_EndPanel01"
+    },
+    {
+      "moduleId": "cme_DrillVertGlassCeramic"
     },
     {
       "moduleId": "cmp_EndPanel"
@@ -22,6 +25,13 @@
     }
   ],
   "assignedVariants": [
+    {
+      "variantId": "cmod_EdgeColor",
+      "default": "P58",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
     {
       "variantId": "cmod_EndPanelLegLength",
       "default": "47.5",
@@ -143,7 +153,7 @@
     },
     {
       "variantId": "mod_TypeElement",
-      "default": "EndPanel",
+      "default": "CornerFillers",
       "required": false,
       "derive": false,
       "fixed": false

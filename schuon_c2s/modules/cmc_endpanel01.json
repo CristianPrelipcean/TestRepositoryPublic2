@@ -8,10 +8,17 @@
   "isDropContainer": false,
   "description": "Construction module for the end panel",
   "groupName": "Panels",
-  "imageId": "21919ca0-61f9-489f-905a-cdfaea8afffe:EndPanel.jpg",
+  "imageId": "f4e98f70-f32c-4ce7-8038-89fd8e381c9b:EndPanel.jpg",
   "restrictionTypeId": "Custom",
   "childModules": [],
   "assignedVariants": [
+    {
+      "variantId": "cmod_EdgeColor",
+      "previewValue": "P58",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
     {
       "variantId": "cmod_EndPanelLegLength",
       "previewValue": "47.5",
@@ -49,7 +56,7 @@
     },
     {
       "variantId": "mod_EdgeBackColor",
-      "previewValue": "Dekton_Laurent",
+      "previewValue": "P58",
       "required": false,
       "derive": true,
       "fixed": false
@@ -63,7 +70,7 @@
     },
     {
       "variantId": "mod_EdgeFrontColor",
-      "previewValue": "Dekton_Laurent",
+      "previewValue": "P58",
       "required": false,
       "derive": true,
       "fixed": false
@@ -84,7 +91,7 @@
     },
     {
       "variantId": "mod_EdgeLeftColor",
-      "previewValue": "Dekton_Laurent",
+      "previewValue": "P58",
       "required": false,
       "derive": true,
       "fixed": false
@@ -98,7 +105,7 @@
     },
     {
       "variantId": "mod_EdgeRightColor",
-      "previewValue": "Dekton_Laurent",
+      "previewValue": "P58",
       "required": false,
       "derive": true,
       "fixed": false
@@ -127,6 +134,13 @@
     {
       "variantId": "mod_Thickness",
       "previewValue": "20",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_TypeElement",
+      "previewValue": "CornerFillers",
       "required": false,
       "derive": true,
       "fixed": false

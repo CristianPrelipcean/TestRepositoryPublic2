@@ -1,0 +1,123 @@
+[
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "ConstructionType",
+    "enumsJson": [
+      {
+        "value": "Groove",
+        "description": "Groove"
+      },
+      {
+        "value": "RebateBead",
+        "description": "RebateBead"
+      }
+    ]
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "FillingGrainDirection",
+    "enumsJson": [
+      {
+        "value": "Lengthwise",
+        "description": "Lengthwise"
+      },
+      {
+        "value": "Crosswise",
+        "description": "Crosswise"
+      },
+      {
+        "value": "None",
+        "description": "None"
+      }
+    ]
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "FrameHorGrainDirection",
+    "enumsJson": [
+      {
+        "value": "Lengthwise",
+        "description": "Lengthwise"
+      },
+      {
+        "value": "Crosswise",
+        "description": "Crosswise"
+      },
+      {
+        "value": "None",
+        "description": "None"
+      }
+    ]
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "FrameType",
+    "refColumnId": "Value"
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "FrameVertGrainDirection",
+    "enumsJson": [
+      {
+        "value": "Lengthwise",
+        "description": "Lengthwise"
+      },
+      {
+        "value": "Crosswise",
+        "description": "Crosswise"
+      },
+      {
+        "value": "None",
+        "description": "None"
+      }
+    ]
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "in_ColorGrainGroupId",
+    "refColumnId": "GrainGroupId"
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "in_FillingColorGrainGroupId",
+    "refColumnId": "GrainGroupId"
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "in_FrameFillingType",
+    "refColumnId": "Value"
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "in_PartDesign",
+    "refColumnId": "Value",
+    "enumsJson": [
+      {
+        "value": "All",
+        "description": "Wildcard"
+      }
+    ]
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "in_Program",
+    "refColumnId": "Value",
+    "enumsJson": [
+      {
+        "value": "All",
+        "description": "Wildcard"
+      }
+    ]
+  },
+  {
+    "tableName": "tab_PanelWoodFrameConstruction",
+    "columnId": "in_TypeElement",
+    "refColumnId": "Value",
+    "enumsJson": [
+      {
+        "value": "All",
+        "description": "Wildcard"
+      }
+    ]
+  }
+]

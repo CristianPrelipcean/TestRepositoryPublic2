@@ -249,6 +249,15 @@ ol.forEach(p =>
       outStr += '<param name="EdgeRight" value="' + k.entry.EdgeRight + '" />' + '\n';
       outStr += '<param name="EdgeDiagram" value="' + k.entry.EdgeTransition + '" />' + '\n'; 
       outStr += '<param name="ArticleGroup" value="' + k.entry.ArticleGroup + '" />' + '\n'; 
+    if (k.entry.laminateTop) {
+     outStr += '<param name="LaminateTop" value="' + k.entry.laminateTop + '" />' + '\n';
+    }
+    if (k.entry.laminateBtm) {
+      outStr += '<param name="LaminateBottom" value="' + k.entry.laminateBtm + '" />' + '\n';      
+    } 
+    if (k.entry.route) {
+      outStr += '<param name="ProductionRoute" value="' + escapeXml(k.entry.route) + '" />' + '\n';
+    }     
       outStr += '</properties>' + '\n';
 
       // Reference to the MPR

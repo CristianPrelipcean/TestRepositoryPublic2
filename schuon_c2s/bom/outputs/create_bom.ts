@@ -29,6 +29,9 @@
     cutWidth: number;
     thickness: number;
     material: string;
+    laminateTop: string;
+    laminateBtm: string;
+    route: string;
     barcode: string;
     grain: number;
     category: string;
@@ -67,6 +70,9 @@
       bom_EdgeLeft: "EdgeLeft",
       bom_EdgeRight: "EdgeRight",
       bom_Material: "material",
+      bom_LaminateTop: "laminateTop",
+      bom_LaminateBtm: "laminateBtm",
+      bom_Route: "route",
       bom_Length: "width",
       bom_Width: "depth",
       bom_CutDimLength1: "cutLength",
@@ -119,6 +125,9 @@
       cutWidth: 0,
       thickness: 0,
       material: '',
+      laminateTop: "",
+      laminateBtm: "",
+      route: "",
       barcode: '',
       grain: 0,
       category: '',

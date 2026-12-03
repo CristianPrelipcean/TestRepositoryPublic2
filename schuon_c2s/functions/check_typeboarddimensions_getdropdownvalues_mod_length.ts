@@ -6,7 +6,7 @@ check_TypeBoardDimensions_getDropDownValues_mod_Length(attr: Checks.ITypeBoardDi
     const minLength = Math.max(...matches.map(m => m.LengthMin));
     const maxLength = Math.min(...matches.map(m => m.LengthMax));
 
-    const step = attr.mod_TypeElement === "CornerFillers" ? 0.5 : 1;
+    const step = attr.mod_TypeElement === "CornerFillers" || attr.mod_TypeElement === "EndPanel" ? 0.5 : 1;
 
     return { min: minLength, max: maxLength, step };
   }
@@ -34,7 +34,7 @@ check_TypeBoardDimensions_getDropDownValues_mod_Length(attr: Checks.ITypeBoardDi
   const minLength = Math.min(...matches.map(m => m.LengthMin));
   const maxLength = Math.max(...matches.map(m => m.LengthMax));
 
-  const step = attr.mod_TypeElement === "CornerFillers" ? 0.5 : 1;
+  const step = attr.mod_TypeElement === "CornerFillers" || attr.mod_TypeElement === "EndPanel" ? 0.5 : 1;
 
   return { min: minLength, max: maxLength, step };
 }

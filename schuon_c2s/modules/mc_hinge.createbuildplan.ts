@@ -11,6 +11,7 @@
   // Add drilling part for nc-data
   //
   // Revisions:
+  // 2026-11-26 | Ludwig Weber | Remove obsolete preview status propagation and guards.
   // 
   //===================================================
 
@@ -18,7 +19,8 @@
   //         Find the object
   //===================================================
 
-  let tablevalue = GlobalFunc.find_HingeMapping(this.mod_Supplier, this.mod_HingeProgram, this.mod_MountingType);
+  
+let tablevalue = GlobalFunc.find_HingeMapping(this.mod_Supplier, this.mod_HingeProgram, this.mod_MountingType);
 
   if (!tablevalue) {
     logError('Hinge mapping not found for supplier/program/mounting type.');

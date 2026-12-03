@@ -10,20 +10,106 @@ cprocess_BoardBom(Elem: any, part: any) {
     const bottomColor: string = part.pa_BtmColor //?? part.pa_TopColor;
     const targetThickness: number = part._thickness;
     const PartSettings = GlobalFunc.find_PartSettings(part._partId, part.pa_TypeElement);
-    const finalDims = { length: part._width, width: part._depth };
+    const finalDims = {length: part._depth, width: part._width};
 
-    //------------------------------------
-    // Saw-Min (machine based rule) -> because there is actually no other way to make sure we are not sending too small parts
-    //------------------------------------
-    const sawMin = {
-      length: part.g.basic_SawCuttingDimensionLengthMin,
-      width: part.g.basic_SawCuttingDimensionWidthMin,
-    };
+    // Minimum saw dimensions
+    const MinSawLength: number = Number(part.g.basic_SawCuttingDimensionLengthMin);
+    const MinSawWidth: number = Number(part.g.basic_SawCuttingDimensionWidthMin);
+
+    interface iSawDimensions {
+      Length1: number;
+      Length2: number;
+      Width1: number;
+      Width2: number;
+      SawMinText: string;
+    }
+
+    // Helper function
+    function CalculateSawDimensions(
+      finalLength: number,
+      finalWidth: number,
+      minSawLength: number,
+      minSawWidth: number
+    ): iSawDimensions {
+
+    // Otherwise entries for length and width
+      let length1 = finalLength;
+      let length2 = 0;
+      let width1 = finalWidth;
+      let width2 = 0;
+      let sawMinText = "";
+
+    // Roule 1
+      // Fertiglänge < 100 UND Fertigbreite < 240
+      if (
+        finalLength < minSawWidth &&
+        finalWidth < minSawLength
+      ) {
+        length1 = minSawWidth;
+        length2 = finalLength;
+
+        width1 = minSawLength;
+        width2 = finalWidth;
+
+        sawMinText = "NA2 Length + Width";
+      }
+
+      // Regel 2:
+      // Fertiglänge < 240 UND Fertigbreite < 100
+      else if (
+        finalLength < minSawLength &&
+        finalWidth < minSawWidth
+      ) {
+        length1 = minSawLength;
+        length2 = finalLength;
+
+        width1 = minSawWidth;
+        width2 = finalWidth;
+
+        sawMinText = "NA2 Length + Width";
+      }
+
+      // Regel 3:
+      // Fertiglänge < 100 UND Fertigbreite >= 240
+      else if (
+        finalLength < minSawWidth &&
+        finalWidth >= minSawLength
+      ) {
+        length1 = minSawWidth;
+        length2 = finalLength;
+
+        width1 = finalWidth;
+
+        sawMinText = "NA1 Length";
+      }
+
+      // Gegenregel:
+      // Fertiglänge >= 240 UND Fertigbreite < 100
+      else if (
+        finalLength >= minSawLength &&
+        finalWidth < minSawWidth
+      ) {
+        length1 = finalLength;
+
+        width1 = minSawWidth;
+        width2 = finalWidth;
+
+        sawMinText = "NA1 Width";
+      }
+
+      return {
+        Length1: length1,
+        Length2: length2,
+        Width1: width1,
+        Width2: width2,
+        SawMinText: sawMinText
+      };
+    }
 
     //------------------------------------
     // Lot group
     //------------------------------------
-    //const lotGroup = GlobalFunc.cfind_LotGroupMapping(part.pa_TypeElement, part.pa_Program);
+    const lotGroup = GlobalFunc.cfind_LotGroupMapping(part.pa_TypeElement, part.pa_Program);
 
     //------------------------------------
     // Edge inputs
@@ -69,7 +155,7 @@ cprocess_BoardBom(Elem: any, part: any) {
     // Programm with 1 material and one color
     //------------------------------------
 
-    if (part.cpa_ProgramGroup.Custom_Group === "OneColor") {
+    if (part.cpa_ProgramGroup_matrix.Custom_Group === "OneColor") {
 
       const board = GlobalFunc.find_BoardMapping(topColor, targetThickness);
 
@@ -95,7 +181,7 @@ cprocess_BoardBom(Elem: any, part: any) {
     // Programm with 1 material and two colors
     //------------------------------------
 
-    else if (part.cpa_ProgramGroup.Custom_Group === "TwoColors") {
+    else if (part.cpa_ProgramGroup_matrix.Custom_Group === "TwoColors") {
 
       const board = GlobalFunc.cfind_2ColorBoardMapping(topColor, bottomColor, targetThickness);
 
@@ -194,30 +280,35 @@ cprocess_BoardBom(Elem: any, part: any) {
       // ---------------- Basic ----------------
       const bomName = PartSettings ? PartSettings.BomPartDescription : part._partId;
       const bomArticleGroup = PartSettings?.PartGroup ?? 'None';
-      const lotGroup = //GlobalFunc.cfind_LotGroupMapping(part.pa_TypeElement, part.pa_Program);
 
-        Board.bom_Type = part._partId;
+      Board.bom_Type = part._partId;
       Board.bom_Name = bomName;
       Board.bom_PartId = part._id;
-      Board.bom_ArticleGroup = bomArticleGroup;
-      Board.bom_Route = "";
+      Board.bom_ArticleGroup = bomArticleGroup;  
       Board.bom_ElementCategory = "";
       Board.bom_ElementType = "Board";
       Board.bom_ElementId = part._id;
       Board.bom_ParentId = part.pa_BomId;
-      Board.bom_ArticleGroup = "" //lotGroup.LotGroup;
-      //Board.bom_Route = '';
+      Board.bom_ArticleGroup = lotGroup.LotGroup;
+      Board.bom_Route = (part.cpa_ProgramGroup_matrix.Custom_Group === "TwoMaterials" && !isMaster) ? "Glas & Keramik" : "Holz";
 
       // ---------------- Dimensions ----------------
-      Board.bom_Length = part._width;
-      Board.bom_Width = part._depth;
+      Board.bom_Length = finalDims.length;
+      Board.bom_Width = finalDims.width;
 
       // final thickness only on master (needs to be checked!)
       Board.bom_Finalthk = plan.Thickness;
 
       // ---------------- Material ----------------
       Board.bom_Material = plan.BoardId!;
-      Board.bom_GrainOrientation = plan.Property[0].Grain == "None" ? "None" : part.pa_PartGrain;
+      
+      if (part.cpa_ProgramGroup_matrix.Custom_Group === "TwoMaterials" && isMaster) {
+        Board.bom_LaminateTop = topColor;
+      }
+
+      const partGrain = plan.Property[0].Grain == "None" ? "None" : part.pa_PartGrain;
+      
+      Board.bom_GrainOrientation = partGrain;
 
       // ---------------- Cut dims ----------------
 
@@ -225,11 +316,18 @@ cprocess_BoardBom(Elem: any, part: any) {
       //const overL = isMaster ? edges.overmeasure.length : 0;
       //const overW = isMaster ? edges.overmeasure.width : 0;
 
-      Board.bom_CutDimLength1 = finalDims.length + (part.cpa_ProgramGroup.Custom_Group === "TwoMaterials" ? (isMaster ? 0.5 : 3.0) : 0);
-      Board.bom_CutDimWidth1 = finalDims.width + (part.cpa_ProgramGroup.Custom_Group === "TwoMaterials" ? (isMaster ? 0.5 : 3.0) : 0);
+      const sawDimensions = CalculateSawDimensions(
+      finalDims.length,
+      finalDims.width,
+      MinSawLength,
+      MinSawWidth
+      );
 
-      Board.bom_CutDimLength2 = 0;
-      Board.bom_CutDimWidth2 = 0;
+      Board.bom_CutDimLength1 = sawDimensions.Length1 + (part.cpa_ProgramGroup_matrix.Custom_Group === "TwoMaterials" ? (isMaster ? 0.5 : 3.0) : 0);
+      Board.bom_CutDimWidth1 = sawDimensions.Width1 + (part.cpa_ProgramGroup_matrix.Custom_Group === "TwoMaterials" ? (isMaster ? 0.5 : 3.0) : 0);
+
+      Board.bom_CutDimLength2 = sawDimensions.Length2;
+      Board.bom_CutDimWidth2 = sawDimensions.Width2;
 
       // ---------------- Edge data (only master) ----------------
       if (isMaster) {
@@ -270,7 +368,7 @@ cprocess_BoardBom(Elem: any, part: any) {
       }
 
       // ---------------- Additional ----------------
-      Board.bom_ExtraInfo1 = "";
+      Board.bom_ExtraInfo1 = sawDimensions.SawMinText;
       Board.bom_ExtraInfo2 = "";
       Board.bom_ExtraInfo3 = "";
 

@@ -7,9 +7,15 @@
   "isDropContainer": false,
   "description": "Dummy module for the root module \"mr_Part\"",
   "groupName": "Library",
-  "imageId": "2a7eba27-f5a2-4535-bf56-239a96fe93b4:ModuleSubarticle.png",
+  "imageId": "c2805b83-0b2c-4645-99ea-53fe680e9d87:ModuleSubarticle.png",
   "restrictionTypeId": "Public",
   "childModules": [
+    {
+      "moduleId": "cme_DrillVertGlassCeramic"
+    },
+    {
+      "moduleId": "cme_HandleGlassCeramic"
+    },
     {
       "moduleId": "mc_FrontPanel01"
     },
@@ -26,6 +32,9 @@
       "moduleId": "me_DrillVert"
     },
     {
+      "moduleId": "me_FrontBuffer"
+    },
+    {
       "moduleId": "me_Handle"
     },
     {
@@ -33,6 +42,13 @@
     }
   ],
   "assignedVariants": [
+    {
+      "variantId": "cmod_EdgeColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
     {
       "variantId": "mod_BtmColor",
       "defaultScript": "this.mod_Color",

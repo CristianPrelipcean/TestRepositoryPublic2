@@ -19,6 +19,7 @@
 // Check the tool
 let tmpTool = "Nothing";
 let mprOutput = true;
+let createMpr = false;
 let tmpKO = "00";
 
 // Variable to set the border when to turn the parts
@@ -115,6 +116,9 @@ bomEntries.forEach(b => {
 		}	
     if(key == "nc_MprRelevant"){
       mprOutput = (value === false) ? false : true;
+    }
+    if (key === "nc_MprRelevant" && value === true) {
+      createMpr = true;
     }
 	});
 
@@ -357,7 +361,9 @@ str += "!" + "\r\n";
 str += "!" + "\r\n";
 
 // Write the File 
-this.createFileEntry(result, part._partId + "_" + part._id + ".mpr", str);
+  if (createMpr) {
+    this.createFileEntry(result, part._partId + "_" + part._id + ".mpr", str);
+  }  
 
 // Reminder
 // str += "  " + b._bomElementTypeId + " (" + b._bomType + ") - " + JSON.stringify(b.a) + "\r\n"

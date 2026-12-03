@@ -1,6 +1,6 @@
 
 
-  let drillVert = this.m.filter(p => p instanceof OD_M_me_DrillVert);
+  let drillVert = this.m.filter(p => (p instanceof OD_M_me_DrillVert || p instanceof OD_M_cme_DrillVertGlassCeramic));
   drillVert.forEach(p => {
     p.setOrigin(0, 0, this.cmod_EndPanelLegLength - this.mod_Thickness);
   })

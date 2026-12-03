@@ -1,3 +1,4 @@
+// 2026-11-26 | Ludwig Weber | Remove obsolete preview status propagation and guards.
 
   // Homag Digital GmbH
   // Create: October 2026
@@ -10,7 +11,8 @@
   // Insert part for the graphics
   // Add drilling part for nc-data
 
-  try {
+  
+try {
 
     let DrillQty = this.mod_DrillQty;
 

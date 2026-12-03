@@ -80,7 +80,8 @@ process_DrawingCalculationsApi() {
                 ['XA', 'PosX'],
                 ['YA', 'PosY'],
                 ['LA', 'Length'],
-                ['TI', 'Width'],
+                //['TI', 'Width'],
+                ['BR', 'Width'],
                 ['YE', 'Radius'],
                 ['TI', 'Depth'],
                 ['SIDE_Description_DE', 'Side'],
@@ -961,9 +962,11 @@ process_DrawingCalculationsApi() {
                 }
                 else if (entry.ToolFeatureDescription === FeatureType.POCKET) {
                     const rw = entry.LA;
-                    const rh = entry.TI;
+                    //const rh = entry.TI;
+                    const rh = entry.BR;
                     const x = fX(entry.XA);
-                    const y = fY(entry.YA + rh / 2);
+                    //const y = fY(entry.YA + rh / 2);
+                    const y = fY(entry.YA);
                     const rx = x - rw / 2;
                     const ry = y - rh / 2;
                     this.annotatedPoints.push(new AnnotatedPoint(rx, ry, FeatureType.POCKET, entry.ToolFeatureDescription));
@@ -1106,12 +1109,22 @@ process_DrawingCalculationsApi() {
                 }
                 else if (entry.ToolFeatureDescription === FeatureType.POCKET) {
                     const rw = entry.LA;
-                    const rh = entry.TI;
+                    //const rh = entry.TI;
+                    const rh = entry.BR;
                     const x = fX(entry.XA);
                     const y = fY(entry.YA + rh / 2);
                     const rx = x - rw / 2;
                     const ry = y - rh / 2;
-                    this.svg.push(new XmlObject('rect', {
+                    this.svg.push(new XmlObject('circle', {
+                        cx: fX(entry.XA),
+                        cy: fY(entry.YA),
+                        r: entry.RD,
+                        fill: DrawingOptions.DrawingColorFillPocket,
+                        stroke: DrawingOptions.DrawingColorStrokeFeature,
+                        'stroke-width': DrawingOptions.DrawingFeatureStrokeWidth,
+                        'vector-effect': 'non-scaling-stroke', 
+                    }));
+                    /*this.svg.push(new XmlObject('rect', {
                         x: rx,
                         y: ry,
                         width: rw,
@@ -1121,6 +1134,7 @@ process_DrawingCalculationsApi() {
                         'stroke-width': DrawingOptions.DrawingFeatureStrokeWidth,
                         'vector-effect': 'non-scaling-stroke',
                     }));
+                    */
                 }
             });
         }

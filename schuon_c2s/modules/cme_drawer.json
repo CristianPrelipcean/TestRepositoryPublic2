@@ -8,7 +8,7 @@
   "isDropContainer": false,
   "description": "Equipment module for drawer",
   "groupName": "Processing",
-  "imageId": "aebdbf67-9e4b-41d2-a281-e7e7049c9651:Drawer.png",
+  "imageId": "d8a75e25-ff40-43cf-b4cd-6b768ba25da2:Drawer.png",
   "restrictionTypeId": "Custom",
   "childModules": [
     {
@@ -61,6 +61,13 @@
     {
       "variantId": "cmod_DrawerBoxType",
       "default": "LegraBox",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_DrillSide",
+      "default": "Back",
       "required": false,
       "derive": false,
       "fixed": false

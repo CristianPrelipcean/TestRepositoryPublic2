@@ -1,4 +1,9 @@
 check_BasicProcessingViews_getDropDownValues_mod_TypeElement(attr: Checks.IBasicProcessingViews_Attributes, selections: SelectionEntry_mod_TypeElement[]): Checks.CheckDropDownEntry[]{
+    // Custom copies use the same processing selection rules as their originals.
+    const processingModuleId = attr._moduleId === 'cme_DrillVertGlassCeramic'
+        ? 'me_DrillVert' : attr._moduleId === 'cme_HandleGlassCeramic'
+        ? 'me_Handle' : attr._moduleId;
+
     const allowedViews: Record<string, string[]> = {
     "me_DrillVert:Front": ["FrontView"],
     "me_DrillVert:Back": ["FrontView"],
@@ -16,7 +21,7 @@ check_BasicProcessingViews_getDropDownValues_mod_TypeElement(attr: Checks.IBasic
 
   // this split is a bit redundant, but it makes the split between calculating dropdowns and solving conflicts explicit.
   if (GlobalFunc.allPropertiesDefined(attr)) {
-    const validViews = allowedViews[`${attr._moduleId}:${attr.mod_DrillSide!}`];
+    const validViews = allowedViews[`${processingModuleId}:${attr.mod_DrillSide!}`];
     const result: Checks.CheckDropDownEntry[] = [];
     for (const selection of selections) {
       const isSelectionMatched = validViews.includes(selection.matrix?.PartView ?? "");
@@ -26,7 +31,7 @@ check_BasicProcessingViews_getDropDownValues_mod_TypeElement(attr: Checks.IBasic
   }
 
   const validViews = attr.mod_DrillSide
-    ? allowedViews[`${attr._moduleId}:${attr.mod_DrillSide}`]
+    ? allowedViews[`${processingModuleId}:${attr.mod_DrillSide}`]
     : undefined;
 
   const result: Checks.CheckDropDownEntry[] = [];

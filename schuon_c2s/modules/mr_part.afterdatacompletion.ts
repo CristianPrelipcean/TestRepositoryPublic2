@@ -19,8 +19,8 @@
 
       // POS Data
       this._posData.set('depth', this.mod_Thickness);
-      this._posData.set('width', this.mod_Length);
-      this._posData.set('height', this.mod_Width);
+      this._posData.set('width', this.mod_Width);
+      this._posData.set('height', this.mod_Length);
       this._posData.set('color', this.mod_Color);
     }
 

@@ -27,6 +27,11 @@
     const boardCategory = GlobalFunc.find_MaterialMapping(boardData[0].Category!)
     const baseMaterialId = boardCategory?.MaterialId;
 
+    //===================================================
+    //          Edge Data
+    //===================================================
+    
+
     // ==================================================
     // Material IDs 
     // ==================================================
@@ -411,6 +416,33 @@
             3
         );
     }
+    /*
+    //===================================================
+    //          Add the Filler
+      //===================================================
+
+    // End panel with 3 parts
+      if (this.cmod_EndPanelType == 'Filler') {
+
+          // ==================================================
+          // PanelFront
+          // ==================================================
+
+          PanelFront = this.addcpart_EndPanelPartFront(0, 0, 0, this.mod_Length, this.mod_Width, this.mod_Thickness);
+          PanelFront.pa_BomId = "Root";
+
+          GlobalFunc.process_AddMaterial(this, PanelFront, 'Front', this.mod_PartGrain, this.mod_Color, this.mod_BtmColor, this.cmod_EdgeColor, this.cmod_EdgeColor, this.cmod_EdgeColor, this.cmod_EdgeColor);
+
+          //SVGPathPanelFront = `M${this.mod_Thickness},0 ${ShapePartFrontDistance},0 ` + `${this.mod_Length},${this.mod_Thickness} ` + `0,${this.mod_Thickness} Z`;
+
+          //PanelFront.extrude(`<svg><path d="${SVGPathPanelFront}"></path></svg>`, 'y');
+
+          PanelLeft = this.addcpart_FillerLeft(0, 0, this.mod_Thickness, this.mod_Thickness, this.mod_Width, this.cmod_FillerLeftLength-this.mod_Thickness);
+
+          GlobalFunc.process_AddMaterial(this, PanelLeft, 'Side', this.mod_PartGrain, this.mod_Color, this.mod_BtmColor, this.cmod_EdgeColor, this.cmod_EdgeColor, this.cmod_EdgeColor, this.cmod_EdgeColor);
+
+      };
+    */
 }
   
 catch (error: any) {

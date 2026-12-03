@@ -7,7 +7,7 @@
   "isDropContainer": false,
   "description": "Simple flat panel part",
   "groupName": "Root",
-  "imageId": "a920c686-479f-483d-b3ab-5b58351f4155:mr_Part.jpg",
+  "imageId": "3c59234f-c33d-4c52-834f-5a8190efbf94:mr_Part.jpg",
   "restrictionTypeId": "Public",
   "childModules": [
     {
@@ -15,6 +15,12 @@
     },
     {
       "moduleId": "cme_Drawer"
+    },
+    {
+      "moduleId": "cme_DrillVertGlassCeramic"
+    },
+    {
+      "moduleId": "cme_HandleGlassCeramic"
     },
     {
       "moduleId": "mc_FrontPanel01"
@@ -32,6 +38,9 @@
       "moduleId": "me_DrillVert"
     },
     {
+      "moduleId": "me_FrontBuffer"
+    },
+    {
       "moduleId": "me_Handle"
     },
     {
@@ -42,6 +51,13 @@
     }
   ],
   "assignedVariants": [
+    {
+      "variantId": "cmod_EdgeColor",
+      "defaultScript": "this.mod_Color",
+      "required": false,
+      "derive": false,
+      "fixed": false
+    },
     {
       "variantId": "mod_BtmColor",
       "defaultScript": "this.mod_Color",
@@ -174,6 +190,9 @@
   "assignedFunctions": [
     {
       "functionId": "ue_Part"
+    },
+    {
+      "functionId": "ue_PartContextPreparation"
     }
   ]
 }

@@ -4,12 +4,17 @@
   "description": "Vertical Drill",
   "wdt": "XYZ",
   "groupName": "Processings",
-  "imageId": "4692c424-b91b-4eac-af06-39e5fb6e1fb7:DrillVert_1.jpg",
+  "imageId": "173c2df5-132a-448a-ba75-af2ebf1d4ac1:DrillVert_1.jpg",
   "model3dImageId": "",
   "invisible": true,
   "restrictionTypeId": "Public",
   "noNcData": false,
   "partVariants": [
+    {
+      "partVarId": "cpa_ProgramGroup",
+      "valueScript": "",
+      "isWritable": false
+    },
     {
       "partVarId": "pa_Diameter",
       "valueScript": "",
@@ -26,8 +31,18 @@
       "isWritable": false
     },
     {
+      "partVarId": "pa_DrillSide",
+      "valueScript": "this.parent.mod_DrillSide",
+      "isWritable": false
+    },
+    {
       "partVarId": "pa_ProcessingTableData",
       "valueScript": "",
+      "isWritable": false
+    },
+    {
+      "partVarId": "pa_Program",
+      "valueScript": "this.parent.mod_Program",
       "isWritable": false
     }
   ],

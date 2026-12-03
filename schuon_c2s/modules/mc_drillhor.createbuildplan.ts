@@ -1,9 +1,11 @@
+// 2026-11-26 | Ludwig Weber | Remove obsolete preview status propagation and guards.
 
   //===================================================
   //          Create part for the graphics
   //===================================================
 
-  try {
+  
+try {
     
     // Define Variables
 

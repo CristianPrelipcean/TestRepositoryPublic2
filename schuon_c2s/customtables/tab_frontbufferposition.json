@@ -1,0 +1,216 @@
+{
+  "tableName": "tab_FrontBufferPosition",
+  "description": "Front buffer positions",
+  "restrictionTypeId": "Public",
+  "isInputUnique": true,
+  "groupName": "ProcessingHardware",
+  "columns": [
+    {
+      "name": "_id",
+      "type": "Integer",
+      "allowNull": false
+    },
+    {
+      "name": "in_OpeningDirection",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_FrontBufferType",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "in_FrontHeightMin",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "in_FrontHeightMax",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "in_FrontWidthMin",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "in_FrontWidthMax",
+      "type": "Dim",
+      "allowNull": false
+    },
+    {
+      "name": "FrontBufferDescriptor",
+      "type": "Text",
+      "allowNull": true
+    },
+    {
+      "name": "FrontBufferEdgeDistanceX",
+      "type": "Dim",
+      "allowNull": false
+    }
+  ],
+  "rows": [
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "1"
+        },
+        {
+          "columnName": "in_OpeningDirection",
+          "value": "All"
+        },
+        {
+          "columnName": "in_FrontBufferType",
+          "value": "All"
+        },
+        {
+          "columnName": "in_FrontHeightMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_FrontHeightMax",
+          "value": "500"
+        },
+        {
+          "columnName": "in_FrontWidthMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_FrontWidthMax",
+          "value": "9999"
+        },
+        {
+          "columnName": "FrontBufferDescriptor",
+          "value": "9.5mm_1_9.5mm"
+        },
+        {
+          "columnName": "FrontBufferEdgeDistanceX",
+          "value": "9.5"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "2"
+        },
+        {
+          "columnName": "in_OpeningDirection",
+          "value": "All"
+        },
+        {
+          "columnName": "in_FrontBufferType",
+          "value": "All"
+        },
+        {
+          "columnName": "in_FrontHeightMin",
+          "value": "500"
+        },
+        {
+          "columnName": "in_FrontHeightMax",
+          "value": "9999"
+        },
+        {
+          "columnName": "in_FrontWidthMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_FrontWidthMax",
+          "value": "9999"
+        },
+        {
+          "columnName": "FrontBufferDescriptor",
+          "value": "9.5mm_1_1_9.5mm"
+        },
+        {
+          "columnName": "FrontBufferEdgeDistanceX",
+          "value": "9.5"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "3"
+        },
+        {
+          "columnName": "in_OpeningDirection",
+          "value": "All"
+        },
+        {
+          "columnName": "in_FrontBufferType",
+          "value": "Ø6↓7"
+        },
+        {
+          "columnName": "in_FrontHeightMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_FrontHeightMax",
+          "value": "9999"
+        },
+        {
+          "columnName": "in_FrontWidthMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_FrontWidthMax",
+          "value": "9999"
+        },
+        {
+          "columnName": "FrontBufferDescriptor",
+          "value": "10mm_1_10mm"
+        },
+        {
+          "columnName": "FrontBufferEdgeDistanceX",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "data": [
+        {
+          "columnName": "_id",
+          "value": "4"
+        },
+        {
+          "columnName": "in_OpeningDirection",
+          "value": "All"
+        },
+        {
+          "columnName": "in_FrontBufferType",
+          "value": "Ø10↓11"
+        },
+        {
+          "columnName": "in_FrontHeightMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_FrontHeightMax",
+          "value": "9999"
+        },
+        {
+          "columnName": "in_FrontWidthMin",
+          "value": "0"
+        },
+        {
+          "columnName": "in_FrontWidthMax",
+          "value": "9999"
+        },
+        {
+          "columnName": "FrontBufferDescriptor",
+          "value": "12mm_1_12mm"
+        },
+        {
+          "columnName": "FrontBufferEdgeDistanceX",
+          "value": "12"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "moduleId": "mc_FrontBuffer",
+  "shortName": "Front buffer Con",
+  "configurable": false,
+  "isRoot": false,
+  "isConfigDummy": false,
+  "isGroupOrchestrator": false,
+  "isDropContainer": false,
+  "description": "Construction module for front buffers",
+  "groupName": "Processing Construction",
+  "imageId": "c3e699c1-91de-4b6f-8b6d-542e5e9dfaf8:Buffer.jpg",
+  "restrictionTypeId": "Internal",
+  "childModules": [],
+  "assignedVariants": [
+    {
+      "variantId": "mod_DrillSide",
+      "previewValue": "Back",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Information",
+      "required": true,
+      "derive": false,
+      "fixed": false
+    },
+    {
+      "variantId": "mod_Program",
+      "previewValue": "Melamin_Woodline",
+      "required": false,
+      "derive": true,
+      "fixed": false
+    }
+  ],
+  "assignedParts": [
+    {
+      "partCode": "part_DrillVert"
+    },
+    {
+      "partCode": "part_ProcessingGraphics"
+    }
+  ],
+  "assignedCustomTables": [
+    {
+      "customTableId": "tab_ErrorList"
+    }
+  ],
+  "assignedFunctions": [
+    {
+      "functionId": "find_ErrorList"
+    },
+    {
+      "functionId": "process_AddMaterial"
+    }
+  ]
+}
